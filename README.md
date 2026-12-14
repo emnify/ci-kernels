@@ -5,29 +5,18 @@ tools for networking and eBPF.
 
 The output of this project are [vimto](https://github.com/lmb/vimto)-compatible
 OCI images pushed to
-[ghcr.io/cilium/ci-kernels](https://ghcr.io/cilium/ci-kernels).
+[ghcr.io/emnify/ci-kernels](https://ghcr.io/emnify/ci-kernels).
+
+Note: this is a fork of Cilium's [ci-kernels](https://github.com/cilium/ci-kernels).
+Cilium is reluctant to accept kernel configuration changes enabling more features
+and [encourages](https://github.com/cilium/ci-kernels/pull/101#issuecomment-6768925318)
+forking. 
 
 ## Supported Versions
 
-Here's an up-to-date list of supported Linux kernel images available in the
-registry. Older images may be cleaned up at any time.
-
-The latest images in each channel receive a floating tag for those not
-particular about targeting specific versions.
-
-<!-- This table is maintained by `update-versions.py`, do not edit. -->
-<!-- versions:begin -->
-| Version | Channel | Image | Tag |
-|---|---|---|---|
-| 7.3-rc4 | mainline | `ghcr.io/cilium/ci-kernels:7.3-rc4` | mainline |
-| 7.2.7 | stable | `ghcr.io/cilium/ci-kernels:7.2.7` | stable |
-| 6.18.53 | longterm | `ghcr.io/cilium/ci-kernels:6.18.53` | longterm |
-| 6.12.111 | longterm | `ghcr.io/cilium/ci-kernels:6.12.111` |  |
-| 6.6.157 | longterm | `ghcr.io/cilium/ci-kernels:6.6.157` |  |
-| 6.1.188 | longterm | `ghcr.io/cilium/ci-kernels:6.1.188` |  |
-| 5.15.221 | longterm | `ghcr.io/cilium/ci-kernels:5.15.221` |  |
-| 5.10.270 | longterm | `ghcr.io/cilium/ci-kernels:5.10.270` |  |
-<!-- versions:end -->
+For an up-to-date list of supported Linux kernel images available in the
+registry consult `matrix/versions.json`. Older images may be cleaned up
+at any time.
 
 Images are built for `linux/amd64` and `linux/arm64` targets.
 
